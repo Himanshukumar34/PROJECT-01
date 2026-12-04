@@ -18,6 +18,8 @@ def total_expense():
         print(f.read())
     print(f"your total expense", count)
 
+def search_expense():
+
 
 while True:
     print("1.Add_expense")
